@@ -1,0 +1,53 @@
+<!--
+Generated with assistance from GitHub Copilot.
+Shopping List Manager with categories, cost tracking,
+multiple lists, and sorting features.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Shopping List Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>🛒 Shopping List Manager</h2>
+
+    <!-- List Selector -->
+    <input type="text" id="listName" placeholder="Enter list name">
+    <button onclick="createList()">Create List</button>
+
+    <select id="listSelector" onchange="loadList()"></select>
+
+    <!-- Add Item -->
+    <input type="text" id="itemName" placeholder="Item name">
+    <input type="number" id="itemCost" placeholder="Cost">
+
+    <select id="category">
+        <option>Dairy</option>
+        <option>Produce</option>
+        <option>Snacks</option>
+        <option>Beverages</option>
+        <option>Other</option>
+    </select>
+
+    <button onclick="addItem()">Add Item</button>
+
+    <!-- Sort -->
+    <button onclick="sortItems()">Sort by Category</button>
+
+    <!-- List -->
+    <ul id="list"></ul>
+
+    <!-- Total -->
+    <h3 id="total"></h3>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

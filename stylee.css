@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    color: white;
+}
+
+.container {
+    width: 420px;
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    background: #3b82f6;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+li {
+    background: #334155;
+    margin: 5px 0;
+    padding: 8px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.purchased {
+    text-decoration: line-through;
+    opacity: 0.6;
+}

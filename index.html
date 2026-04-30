@@ -1,0 +1,57 @@
+<!--
+Generated with assistance from GitHub Copilot.
+Enhanced with advanced features like edit, priority, budget tracking,
+export/import, and undo functionality.
+-->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Shopping List Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>🛒 Shopping List</h2>
+
+<!-- Create List -->
+<div class="row">
+    <input type="text" id="listName" placeholder="New list name">
+    <button onclick="createList()">Add</button>
+</div>
+
+<select id="listSelector" onchange="loadList()"></select>
+
+<!-- Add Item -->
+<div class="row">
+    <input type="text" id="itemName" placeholder="Item name">
+    <input type="number" id="itemCost" placeholder="₹">
+</div>
+
+<div class="row">
+    <select id="category">
+        <option>Dairy</option>
+        <option>Produce</option>
+        <option>Snacks</option>
+        <option>Beverages</option>
+        <option>Other</option>
+    </select>
+    <button onclick="addItem()">Add Item</button>
+</div>
+
+<!-- List -->
+<ul id="list"></ul>
+
+<!-- Summary -->
+<h3 id="total"></h3>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
